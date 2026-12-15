@@ -1,17 +1,65 @@
 .editor :global(.w-md-editor-toolbar) {
   min-height: 60px !important;
+  height: auto !important;
   display: flex !important;
   align-items: center !important;
-  padding: 0 16px !important;
+  justify-content: space-between !important;
+  flex-wrap: wrap !important;
+  row-gap: 8px;
+  padding: 8px 12px !important;
+  box-sizing: border-box;
 }
 
 .editor :global(.w-md-editor-toolbar ul) {
-  height: 100%;
+  height: auto;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
+}
+
+.editor :global(.w-md-editor-toolbar ul:last-child) {
+  margin-left: auto;
 }
 
 .editor :global(.w-md-editor-toolbar button) {
   transform: scale(1.5);
   margin: 0 6px;
+}
+
+.editor :global(.w-md-editor-toolbar button.editor-action) {
+  transform: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: auto;
+  margin: 0 4px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  line-height: 1.2;
+  color: #d1d5db;
+}
+
+.editor :global(.w-md-editor-toolbar button.editor-action[data-active="true"]) {
+  background: #3f3f46;
+  color: #fff;
+}
+
+.editor :global(.w-md-editor-toolbar button.editor-action:disabled) {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.plainEditor :global(.w-md-editor-area) {
+  height: 100%;
+}
+
+.plainEditor :global(.w-md-editor-text) {
+  height: 100% !important;
+  min-height: 100% !important;
+}
+
+.plainEditor :global(textarea.w-md-editor-text-input) {
+  height: 100% !important;
+  overflow: auto !important;
 } 
